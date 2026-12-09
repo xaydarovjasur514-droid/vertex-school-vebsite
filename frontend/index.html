@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maktab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="wrap nav">
+      <a class="brand" href="#">Maktab</a>
+      <a href="#teachers">O'qituvchilar</a>
+      <a href="#students">O'quvchilar</a>
+    </nav>
+    <div class="wrap hero-body">
+      <h1>Bilim shu yerda <mark>boshlanadi</mark></h1>
+      <p>Ustozlarimiz va o'quvchilarimiz bilan tanishing.</p>
+      <a class="button" href="#teachers">Jamoani ko'rish</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="teachers">
+      <h2>O'qituvchilar</h2>
+      <div class="teachers" id="teacher-list"></div>
+    </section>
+    <section id="students">
+      <h2>O'quvchilar</h2>
+      <div class="register">
+        <div class="register-head">
+          <span>Ism</span>
+          <span>Sinf</span>
+          <span>Sinf rahbari</span>
+        </div>
+        <div id="student-list"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">Maktab</footer>
+  <script src="app.js"></script>
+</body>
+</html>
